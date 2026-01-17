@@ -1,0 +1,5 @@
+pyautogui==0.9.54
+keyboard==0.13.5
+Pillow>=9.0.0
+ultralytics==8.0.0
+mouseinfo==0.1.3

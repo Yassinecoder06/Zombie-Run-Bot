@@ -1,0 +1,33 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+ENV/
+VENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+runs/
+screenshots/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
